@@ -39,7 +39,7 @@ if st.button("Hedefimi Hesapla", use_container_width=True):
     if gereken <= 0:
         st.success(
             "İkinci yazılı, dinleme ve konuşma sınavlarından "
-            "0 alsanız bile 70 hedefini karşılıyorsunuz."
+            "0 alsanız bile 50 hedefini karşılıyorsunuz."
         )
 
     elif gereken <= 100:
@@ -49,13 +49,13 @@ if st.button("Hedefimi Hesapla", use_container_width=True):
 
         st.success(
             f"Üç sınavdan da {gereken} alırsanız "
-            "70 puan hedefine ulaşırsınız."
+            "50 puan hedefine ulaşırsınız."
         )
 
     else:
         st.error(
             "İkinci üç sınavdan 100 alsanız bile "
-            "70 hedefine ulaşamıyorsunuz."
+            "50 hedefine ulaşamıyorsunuz."
         )
 
 st.divider()
