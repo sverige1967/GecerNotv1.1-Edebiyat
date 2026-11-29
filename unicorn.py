@@ -30,7 +30,7 @@ k1 = st.number_input("Birinci konuşma", min_value=0, max_value=100, value=50)
 if st.button("Hedefimi Hesapla", use_container_width=True):
 
     gereken = math.ceil(
-        (70 - 0.35*y1 - 0.075*d1 - 0.075*k1) / 0.5
+        (50 - 0.35*y1 - 0.075*d1 - 0.075*k1) / 0.5
     )
 
     st.divider()
