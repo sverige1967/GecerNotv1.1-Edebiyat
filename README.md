@@ -8,7 +8,7 @@ GeçerNot, Türk Dili ve Edebiyatı dersinde öğrencilerin ikinci sınavlarda a
 - Birinci dinleme notunu girme
 - Birinci konuşma notunu girme
 - İkinci sınavlar için gereken minimum ortak notu hesaplama
-- 70 puanlık hedefe göre sonuç gösterme
+- 50 puanlık hedefe göre sonuç gösterme
 
 ## ⚖️ Not Ağırlıkları
 
